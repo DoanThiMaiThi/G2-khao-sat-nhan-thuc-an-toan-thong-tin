@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/ket_qua/
+*NOI_BO*
+tai_khoan_gia_lap.csv
+
+data/noi_bo/

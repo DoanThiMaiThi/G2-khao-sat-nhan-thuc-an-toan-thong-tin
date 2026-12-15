@@ -1,0 +1,17 @@
+test_FR01_dap_an_hop_le (test_bo_sung.TestBoSung.test_FR01_dap_an_hop_le) ... ok
+test_FR02_FR04_cung_ma_trong_thiet_ke (test_bo_sung.TestBoSung.test_FR02_FR04_cung_ma_trong_thiet_ke) ... ok
+test_FR03_dieu_kien_trong_thiet_ke (test_bo_sung.TestBoSung.test_FR03_dieu_kien_trong_thiet_ke) ... ok
+test_FR05_chuan_hoa_noi_dung (test_bo_sung.TestBoSung.test_FR05_chuan_hoa_noi_dung) ... ok
+test_FR05_tu_choi_noi_dung_sai (test_bo_sung.TestBoSung.test_FR05_tu_choi_noi_dung_sai) ... ok
+test_FR06_tong_hop (test_bo_sung.TestBoSung.test_FR06_tong_hop) ... ok
+test_FR07_NFR02_mau_tu_nguyen (test_bo_sung.TestBoSung.test_FR07_NFR02_mau_tu_nguyen) ... ok
+test_NFR04_thieu_cung_cau_o_hai_tep (test_bo_sung.TestBoSung.test_NFR04_thieu_cung_cau_o_hai_tep) ... ok
+test_FR01_12_ma_cau (test_xu_ly_khao_sat.TestG2.test_FR01_12_ma_cau) ... ok
+test_FR05_ghep_36_dong (test_xu_ly_khao_sat.TestG2.test_FR05_ghep_36_dong) ... ok
+test_FR06_khong_co_ten (test_xu_ly_khao_sat.TestG2.test_FR06_khong_co_ten) ... ok
+test_NFR04_thieu_cau (test_xu_ly_khao_sat.TestG2.test_NFR04_thieu_cau) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.008s
+
+OK

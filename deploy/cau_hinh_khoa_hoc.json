@@ -1,0 +1,75 @@
+{
+  "course": "Khao sat ATTT - G2 lab",
+  "status": "design_only",
+  "questions": [
+    "ATTT-PW-01",
+    "ATTT-PW-02",
+    "ATTT-PW-03",
+    "ATTT-PH-01",
+    "ATTT-PH-02",
+    "ATTT-PH-03",
+    "ATTT-MB-01",
+    "ATTT-MB-02",
+    "ATTT-NW-01",
+    "ATTT-NW-02",
+    "ATTT-DL-01",
+    "ATTT-DL-02"
+  ],
+  "activities": [
+    {
+      "name": "Phieu truoc",
+      "type": "quiz",
+      "idnumbers": [
+        "ATTT-PW-01",
+        "ATTT-PW-02",
+        "ATTT-PW-03",
+        "ATTT-PH-01",
+        "ATTT-PH-02",
+        "ATTT-PH-03",
+        "ATTT-MB-01",
+        "ATTT-MB-02",
+        "ATTT-NW-01",
+        "ATTT-NW-02",
+        "ATTT-DL-01",
+        "ATTT-DL-02"
+      ],
+      "completion": "submit",
+      "requires": [],
+      "shuffle_answers": true,
+      "show_correct_answers": false
+    },
+    {
+      "name": "Bai hoc",
+      "type": "page",
+      "content": "deploy/bai_hoc.html",
+      "completion": "view",
+      "requires": [
+        "Phieu truoc"
+      ]
+    },
+    {
+      "name": "Phieu sau",
+      "type": "quiz",
+      "idnumbers": [
+        "ATTT-PW-01",
+        "ATTT-PW-02",
+        "ATTT-PW-03",
+        "ATTT-PH-01",
+        "ATTT-PH-02",
+        "ATTT-PH-03",
+        "ATTT-MB-01",
+        "ATTT-MB-02",
+        "ATTT-NW-01",
+        "ATTT-NW-02",
+        "ATTT-DL-01",
+        "ATTT-DL-02"
+      ],
+      "completion": "submit",
+      "requires": [
+        "Bai hoc"
+      ],
+      "shuffle_answers": true,
+      "show_correct_answers": false
+    }
+  ]
+}

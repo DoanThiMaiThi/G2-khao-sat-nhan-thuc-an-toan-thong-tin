@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/Khao_sat_ATTT_lab</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-PW-01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Mật khẩu nào an toàn nhất cho tài khoản email trường?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-PW-01</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>matkhau123</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ngay sinh 01011990</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Một cụm từ dài, duy nhất, lưu trong trình quản lý mật khẩu</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tên người yêu kèm số 1</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-PW-02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Dùng chung một mật khẩu cho nhiều trang web có rủi ro gì?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-PW-02</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Không có rủi ro nếu mật khẩu dài</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Một trang bị lộ thì các tài khoản khác cũng bị chiếm</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Chỉ rủi ro với mạng xã hội</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Làm chậm đăng nhập</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-PW-03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Xác thực đa yếu tố (MFA) giúp gì?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-PW-03</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Thay thế hoàn toàn mật khẩu yếu</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Ngăn đăng nhập ngay cả khi lộ mật khẩu nếu kẻ gian không có yếu tố thứ hai</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tăng tốc độ mạng</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Mã hóa ổ cứng</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-PH-01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Email báo 'tài khoản sắp bị khóa, bấm link xác minh trong 24h'. Bạn nên làm gì?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-PH-01</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Bấm link và đăng nhập ngay</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Trả lời email gửi mật khẩu</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Không bấm; tự vào cổng chính thức của trường hoặc hỏi phòng CNTT</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Chuyển tiếp cho bạn bè</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-PH-02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Dấu hiệu nào cho thấy một liên kết có thể giả mạo?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-PH-02</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Tên miền giống nhưng sai chính tả so với tên miền trường</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Có https</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Liên kết ngắn gọn</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Có logo trường</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-PH-03</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Ai được phép hỏi mật khẩu của bạn qua email?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-PH-03</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Phòng CNTT</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Giảng viên</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Không ai</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ngân hàng</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-MB-01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Cài ứng dụng từ nguồn nào an toàn hơn?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-MB-01</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Tệp APK gửi qua tin nhắn</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Kho ứng dụng chính thức</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Trang web quảng cáo</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Bạn bè chia sẻ qua USB</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-MB-02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Khi mất điện thoại, việc nên làm đầu tiên là?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-MB-02</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Chờ người nhặt được liên lạc</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Khóa/xóa thiết bị từ xa và đổi mật khẩu các tài khoản quan trọng</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Mua máy mới</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Đăng lên mạng xã hội</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-NW-01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Dùng Wi-Fi công cộng không mật khẩu, nên tránh việc gì?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-NW-01</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Đọc báo</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Đăng nhập tài khoản ngân hàng hoặc tài khoản quan trọng</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Xem bản đồ</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Nghe nhạc</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-NW-02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Biểu tượng ổ khóa (https) trên trình duyệt cho biết điều gì?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-NW-02</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Trang web chắc chắn hợp pháp</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Kết nối tới máy chủ được mã hóa</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Không có virus</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Trang của nhà nước</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-DL-01</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Cách chia sẻ tài liệu chứa dữ liệu cá nhân của lớp an toàn hơn?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-DL-01</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Đăng công khai lên nhóm mạng xã hội</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Chia sẻ có giới hạn người xem qua hệ thống của trường</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Gửi cho mọi người trong danh bạ</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>In ra dán bảng tin</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>ATTT-DL-02</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Cập nhật phần mềm hệ điều hành có tác dụng chính nào về an ninh?&lt;/p&gt;</text>
+    </questiontext>
+    <idnumber>ATTT-DL-02</idnumber>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Đổi giao diện</text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Vá lỗ hổng đã biết</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tăng dung lượng</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Xóa dữ liệu rác</text>
+    </answer>
+  </question>
+</quiz>

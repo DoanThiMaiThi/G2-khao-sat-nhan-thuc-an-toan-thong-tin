@@ -1,0 +1,13 @@
+﻿ma,trang_thai,bang_chung,phan_tram_uoc_tinh,con_lai
+FR-01,ĐL,data/sample/ngan_hang_cau_hoi_moodle.xml; test_FR01_dap_an_hop_le,85,Import Moodle và duyệt nguồn
+FR-02,ĐL,deploy/cau_hinh_khoa_hoc.json; test_FR02_FR04_cung_ma_trong_thiet_ke,50,Tạo Quiz trước và chạy
+FR-03,ĐL,deploy/bai_hoc.html; test_FR03_dieu_kien_trong_thiet_ke,70,Cấu hình Page và chạy điều kiện
+FR-04,ĐL,deploy/cau_hinh_khoa_hoc.json; test_FR02_FR04_cung_ma_trong_thiet_ke,50,Tạo Quiz sau và đối chiếu trên lab
+FR-05,ĐL,src/chuan_hoa_va_tong_hop.py; evidence/FR-05/kiem_thu.txt,80,Chuyển đổi từ định dạng xuất Moodle thật
+FR-06,XB,evidence/FR-06/tong_hop.csv; test_FR06_tong_hop,100,Kiểm tra lại khi có dữ liệu Moodle
+FR-07,XB,data/sample/MAU_DONG_Y.md; test_FR07_NFR02_mau_tu_nguyen,100,GV duyệt trước khi mời người thật
+FR-08,ĐL,deploy/README.md; deploy/cau_hinh_khoa_hoc.json,25,Xác nhận triển khai Moodle không sửa lõi
+NFR-01,ĐL,deploy/README.md,,Xác nhận URL lab
+NFR-02,XB,data/sample/MAU_DONG_Y.md; test_FR07_NFR02_mau_tu_nguyen,,GV rà soát trước khảo sát thật
+NFR-03,ĐL,README.md; deploy/tao_tai_khoan_mau.py,,Chạy dựng lại Moodle
+NFR-04,ĐL,test_NFR04_thieu_cau; test_FR02_FR04_cung_ma_trong_thiet_ke,,Đối chiếu hai Quiz trên lab

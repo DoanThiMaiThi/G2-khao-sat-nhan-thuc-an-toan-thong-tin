@@ -1,0 +1,2 @@
+# Dữ liệu mẫu G2
+Các câu hỏi và ba CSV được khôi phục từ nội dung mẫu giảng viên cung cấp trong cuộc trò chuyện. Tất cả là giả lập. XML có 12 idnumber; dùng XML khi nhập Moodle. CSV chuẩn hóa gồm ma_gia, ma_cau, phuong_an (A–D theo thứ tự gốc, không phải vị trí đã xáo trộn trên Moodle). `sau_thieu_cau_LOI.csv` thiếu ATTT-DL-02 của cả ba người. Ghép hợp lệ: 36 dòng; tệp lỗi: 33 dòng, phải bị từ chối. Bảng truy nguồn còn cần kiểm chứng và GV duyệt. Không công khai bảng nối tài khoản hoặc mật khẩu; giữ riêng bản gốc của thầy. Không dùng mẫu để kết luận hiệu quả đào tạo.

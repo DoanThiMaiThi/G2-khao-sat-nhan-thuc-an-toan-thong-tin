@@ -1,0 +1,2 @@
+Loi: Khac bo cau/nguoi: thieu o sau [('P001', 'ATTT-DL-02'), ('P002', 'ATTT-DL-02'), ('P003', 'ATTT-DL-02')]; thieu o truoc []
+Exit code: 1

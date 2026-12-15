@@ -1,0 +1,37 @@
+﻿ma_gia,ma_cau,noi_dung
+P001,ATTT-PW-01,"Một cụm từ dài, duy nhất, lưu trong trình quản lý mật khẩu"
+P001,ATTT-PW-02,Một trang bị lộ thì các tài khoản khác cũng bị chiếm
+P001,ATTT-PW-03,Ngăn đăng nhập ngay cả khi lộ mật khẩu nếu kẻ gian không có yếu tố thứ hai
+P001,ATTT-PH-01,Bấm link và đăng nhập ngay
+P001,ATTT-PH-02,Tên miền giống nhưng sai chính tả so với tên miền trường
+P001,ATTT-PH-03,Phòng CNTT
+P001,ATTT-MB-01,Bạn bè chia sẻ qua USB
+P001,ATTT-MB-02,Chờ người nhặt được liên lạc
+P001,ATTT-NW-01,Xem bản đồ
+P001,ATTT-NW-02,Kết nối tới máy chủ được mã hóa
+P001,ATTT-DL-01,Chia sẻ có giới hạn người xem qua hệ thống của trường
+P001,ATTT-DL-02,Vá lỗ hổng đã biết
+P002,ATTT-PW-01,Ngay sinh 01011990
+P002,ATTT-PW-02,Chỉ rủi ro với mạng xã hội
+P002,ATTT-PW-03,Ngăn đăng nhập ngay cả khi lộ mật khẩu nếu kẻ gian không có yếu tố thứ hai
+P002,ATTT-PH-01,Không bấm; tự vào cổng chính thức của trường hoặc hỏi phòng CNTT
+P002,ATTT-PH-02,Tên miền giống nhưng sai chính tả so với tên miền trường
+P002,ATTT-PH-03,Không ai
+P002,ATTT-MB-01,Kho ứng dụng chính thức
+P002,ATTT-MB-02,Khóa/xóa thiết bị từ xa và đổi mật khẩu các tài khoản quan trọng
+P002,ATTT-NW-01,Đăng nhập tài khoản ngân hàng hoặc tài khoản quan trọng
+P002,ATTT-NW-02,Kết nối tới máy chủ được mã hóa
+P002,ATTT-DL-01,Chia sẻ có giới hạn người xem qua hệ thống của trường
+P002,ATTT-DL-02,Xóa dữ liệu rác
+P003,ATTT-PW-01,"Một cụm từ dài, duy nhất, lưu trong trình quản lý mật khẩu"
+P003,ATTT-PW-02,Chỉ rủi ro với mạng xã hội
+P003,ATTT-PW-03,Ngăn đăng nhập ngay cả khi lộ mật khẩu nếu kẻ gian không có yếu tố thứ hai
+P003,ATTT-PH-01,Không bấm; tự vào cổng chính thức của trường hoặc hỏi phòng CNTT
+P003,ATTT-PH-02,Có https
+P003,ATTT-PH-03,Không ai
+P003,ATTT-MB-01,Kho ứng dụng chính thức
+P003,ATTT-MB-02,Khóa/xóa thiết bị từ xa và đổi mật khẩu các tài khoản quan trọng
+P003,ATTT-NW-01,Đăng nhập tài khoản ngân hàng hoặc tài khoản quan trọng
+P003,ATTT-NW-02,Kết nối tới máy chủ được mã hóa
+P003,ATTT-DL-01,Chia sẻ có giới hạn người xem qua hệ thống của trường
+P003,ATTT-DL-02,Vá lỗ hổng đã biết

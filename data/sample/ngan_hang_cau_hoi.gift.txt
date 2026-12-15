@@ -1,0 +1,83 @@
+::ATTT-PW-01:: Mật khẩu nào an toàn nhất cho tài khoản email trường? {
+~matkhau123
+~Ngay sinh 01011990
+=Một cụm từ dài, duy nhất, lưu trong trình quản lý mật khẩu
+~Tên người yêu kèm số 1
+}
+
+::ATTT-PW-02:: Dùng chung một mật khẩu cho nhiều trang web có rủi ro gì? {
+~Không có rủi ro nếu mật khẩu dài
+=Một trang bị lộ thì các tài khoản khác cũng bị chiếm
+~Chỉ rủi ro với mạng xã hội
+~Làm chậm đăng nhập
+}
+
+::ATTT-PW-03:: Xác thực đa yếu tố (MFA) giúp gì? {
+~Thay thế hoàn toàn mật khẩu yếu
+=Ngăn đăng nhập ngay cả khi lộ mật khẩu nếu kẻ gian không có yếu tố thứ hai
+~Tăng tốc độ mạng
+~Mã hóa ổ cứng
+}
+
+::ATTT-PH-01:: Email báo 'tài khoản sắp bị khóa, bấm link xác minh trong 24h'. Bạn nên làm gì? {
+~Bấm link và đăng nhập ngay
+~Trả lời email gửi mật khẩu
+=Không bấm; tự vào cổng chính thức của trường hoặc hỏi phòng CNTT
+~Chuyển tiếp cho bạn bè
+}
+
+::ATTT-PH-02:: Dấu hiệu nào cho thấy một liên kết có thể giả mạo? {
+=Tên miền giống nhưng sai chính tả so với tên miền trường
+~Có https
+~Liên kết ngắn gọn
+~Có logo trường
+}
+
+::ATTT-PH-03:: Ai được phép hỏi mật khẩu của bạn qua email? {
+~Phòng CNTT
+~Giảng viên
+=Không ai
+~Ngân hàng
+}
+
+::ATTT-MB-01:: Cài ứng dụng từ nguồn nào an toàn hơn? {
+~Tệp APK gửi qua tin nhắn
+=Kho ứng dụng chính thức
+~Trang web quảng cáo
+~Bạn bè chia sẻ qua USB
+}
+
+::ATTT-MB-02:: Khi mất điện thoại, việc nên làm đầu tiên là? {
+~Chờ người nhặt được liên lạc
+=Khóa/xóa thiết bị từ xa và đổi mật khẩu các tài khoản quan trọng
+~Mua máy mới
+~Đăng lên mạng xã hội
+}
+
+::ATTT-NW-01:: Dùng Wi-Fi công cộng không mật khẩu, nên tránh việc gì? {
+~Đọc báo
+=Đăng nhập tài khoản ngân hàng hoặc tài khoản quan trọng
+~Xem bản đồ
+~Nghe nhạc
+}
+
+::ATTT-NW-02:: Biểu tượng ổ khóa (https) trên trình duyệt cho biết điều gì? {
+~Trang web chắc chắn hợp pháp
+=Kết nối tới máy chủ được mã hóa
+~Không có virus
+~Trang của nhà nước
+}
+
+::ATTT-DL-01:: Cách chia sẻ tài liệu chứa dữ liệu cá nhân của lớp an toàn hơn? {
+~Đăng công khai lên nhóm mạng xã hội
+=Chia sẻ có giới hạn người xem qua hệ thống của trường
+~Gửi cho mọi người trong danh bạ
+~In ra dán bảng tin
+}
+
+::ATTT-DL-02:: Cập nhật phần mềm hệ điều hành có tác dụng chính nào về an ninh? {
+~Đổi giao diện
+=Vá lỗ hổng đã biết
+~Tăng dung lượng
+~Xóa dữ liệu rác
+}
